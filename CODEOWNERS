@@ -1,0 +1,22 @@
+# Mirrors docs/TEAM_RESPONSIBILITIES.md section 2. Later rules win, so specific paths come last.
+# Replace each @team handle with the real GitHub user or team once the repository is on GitHub.
+
+*                               @digitalbouquet/fullstack
+/docs/                          @digitalbouquet/pm
+/docs/research/                 @digitalbouquet/research
+/docs/design/                   @digitalbouquet/design
+/docs/ai/                       @digitalbouquet/ai
+/docs/qa/                       @digitalbouquet/qa
+/docs/ops/                      @digitalbouquet/fullstack
+/docs/seo/                      @digitalbouquet/seo
+/src/styles/                    @digitalbouquet/design
+/public/brand/                  @digitalbouquet/design
+/assets-src/                    @digitalbouquet/ai
+/prompts/                       @digitalbouquet/ai
+/tests/                         @digitalbouquet/qa
+/e2e/                           @digitalbouquet/qa
+/src/seo/                       @digitalbouquet/seo
+/src/app/sitemap.ts             @digitalbouquet/seo
+/src/app/robots.ts              @digitalbouquet/seo
+/content/                       @digitalbouquet/seo
+/.claude/agents/                @digitalbouquet/pm
