@@ -4,6 +4,9 @@ Format based on Keep a Changelog. Versions follow SemVer once code exists.
 
 ## [Unreleased]
 
+### Changed — 2026-12-08 (GitHub)
+- Repository pushed to https://github.com/vaibhavb33/mydigibouquet22 (`main`, public).
+
 ### Added — 2026-12-08 (style test approach decided)
 - Owner decision: the style test compares **both** AI-generated and stock images. `docs/ai/STYLE_TEST_PLAN.md` covers 3 tracks (Adobe Firefly, FLUX via fal.ai, stock), the same 5-item test set, a weighted scoring sheet, must-pass gates, and the accounts needed. AI-01 is blocked on those accounts.
 

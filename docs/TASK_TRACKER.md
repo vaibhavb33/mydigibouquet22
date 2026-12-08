@@ -11,7 +11,7 @@
 | PM-01 | Approve the master plan v0.4 and the ADRs | Owner / CTO | `docs/*` | — | **Done** (approved 2026-12-08) |
 | PM-02 | Confirm ownership of mydigibouquet.com | Owner | — | — | **Done**: owner confirmed 2026-12-08 (GoDaddy, registered 2026-10-31, renews by 2027-10-31) |
 | PM-04 | Trademark check on "MyDigiBouquet" (the reference site uses "Digibouquet") before logo work | Owner (or lawyer) | — | — | **Waiting on owner** |
-| FS-01 | Repository, branch protection, CODEOWNERS | Full-Stack | `.github/**`, `CODEOWNERS` | PM-01 | **In Progress**: local git repo, CODEOWNERS and PR template done; GitHub repo and branch protection wait on a GitHub org from the owner |
+| FS-01 | Repository, branch protection, CODEOWNERS | Full-Stack | `.github/**`, `CODEOWNERS` | PM-01 | **In Progress**: pushed to github.com/vaibhavb33/mydigibouquet22 (public) on 2026-12-08. Left: branch protection on `main`, and real GitHub handles in CODEOWNERS |
 | FS-02 | Scaffold Next.js, TypeScript, Tailwind, lint, CI | Full-Stack | root config, `src/app/layout.tsx`, `src/app/page.tsx` | FS-01 | **In Review**: Next.js 16.5, TypeScript, Tailwind 4, ESLint; lint, typecheck and build pass. CI waits for GitHub |
 | FS-03 | Provision Vercel, Neon, R2, Resend; add `.env.example`; DNS for mydigibouquet.com | Full-Stack | `.env.example`, `db/**`, `docs/ops/**` | FS-01, PM-02 | **In Progress**: `.env.example` and the DNS guide are ready; accounts wait on owner |
 | QA-01 | Test harness: Vitest, Playwright (3 viewports), axe, Lighthouse CI | QA | `tests/**`, `e2e/**`, test configs | FS-02 | Backlog |
